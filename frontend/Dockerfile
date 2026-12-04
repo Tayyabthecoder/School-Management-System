@@ -9,7 +9,7 @@ COPY . .
 RUN npm run build
 
 # Stage 2: Nginx Production Image (HTTPS on 443, HTTP 80 redirects)
-FROM nginx:alpine@sha256:fed7e14be83cbd2661a75cdc5b872d936cf155d46c327084d30b8df19ae88d72 AS runner
+FROM nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae AS runner
 
 # openssl is only needed to create a self-signed certificate when none is mounted
 RUN apk add --no-cache openssl
